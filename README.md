@@ -1,182 +1,109 @@
-
-<!-- ================= HEADER ================= -->
-
-<div align="center">
-
-<img src="assets/ocean-banner.svg" width="100%" alt="Yahya Charih - Developer Banner"/>
-
-<br/>
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=5CE1E6&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+Enterprise+Applications;AI+%26+Machine+Learning+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/charihyahya-max">
-  <img src="https://img.shields.io/badge/GitHub-charihyahya--max-0D1B2A?style=for-the-badge&logo=github&logoColor=5CE1E6"/>
-</a>
-<a href="https://www.linkedin.com/in/yahya-charih-4a211a387/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=5CE1E6"/>
-</a>
-<a href="https://smarthealth-ai-v2.streamlit.app/">
-  <img src="https://img.shields.io/badge/Live%20Demo-SmartHealth%20AI-0D1B2A?style=for-the-badge&logo=streamlit&logoColor=5CE1E6"/>
-</a>
-
-</div>
-
----
-
-## 🌊 About Me
-
-Hello! I'm **Yahya Charih**, a Full-Stack Developer from Casablanca, Morocco.
-
-I'm currently a second-year Full-Stack Development student at **OFPPT**, focused on building practical software solutions and developing strong engineering skills.
-
-My interests include:
-
-- Full-Stack Web Development
-- Backend Engineering & REST APIs
-- Enterprise Application Architecture
-- Artificial Intelligence & Machine Learning
-- Web Security & Cybersecurity
-
-I enjoy turning real-world problems into functional, scalable applications.
-
----
-
-## ⚡ Technical Stack
-
-### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,tailwind,vite&theme=dark" />
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Yahya Charih, Full-Stack Developer. ProcureFlow architecture with implemented and in-development modules">
 </p>
 
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,python&theme=dark" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/yahya-charih-4a211a387/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://smarthealth-ai-v2.streamlit.app/">Live demo</a> &nbsp;·&nbsp;
+  <a href="https://github.com/charihyahya-max/SmartHealth-AI-V2">SmartHealth source</a>
 </p>
 
-### AI & Machine Learning
+## About Me
 
-<p>
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+I am a second-year Full-Stack Development student at OFPPT in Morocco. I work with React, TypeScript and Laravel on web applications, and with Python on machine learning projects.
+
+I am looking for an internship (PFE, Full-Stack or Backend Development) where I can contribute to real software and grow with an engineering team.
+
+## Featured Projects
+
+### ProcureFlow Enterprise
+
+`Enterprise full-stack application` &nbsp; `In development`
+
+A modular procurement and supplier management platform, built as a modular monolith.
+
+**Stack:** Laravel 13 · React · TypeScript · MySQL · Laravel Sanctum
+
+| Implemented areas | In development |
+| :--- | :--- |
+| Authentication<br>Organization management<br>Tenant isolation<br>Purchase requests<br>Audit logs | Approval workflow<br>Budget management |
+
+<!-- TODO: add the verified repository link -->
+**Repository:** _link to be added_
+
+---
+
+### SmartHealth AI
+
+`Machine learning` &nbsp; `Healthcare AI`
+
+Diabetes risk prediction using machine learning, delivered as a Streamlit web app.
+
+**Stack:** Python · Streamlit · XGBoost · Plotly<br>
+**Data:** BRFSS, 253,680 original records, 21 features
+
+**[Open the live app](https://smarthealth-ai-v2.streamlit.app/)** &nbsp;·&nbsp; **[View the source](https://github.com/charihyahya-max/SmartHealth-AI-V2)**
+
+<sub>A machine learning project, not a medical diagnostic tool.</sub>
+
+---
+
+### ChurnGuard AI
+
+`Machine learning` &nbsp; `Explainable AI`
+
+Customer churn prediction with SHAP used to explain the model.
+
+**Stack:** Python · XGBoost · SHAP<br>
+**Data:** IBM Telco Customer Churn, 7,043 records
+
+| ROC-AUC | PR-AUC | F1-score |
+| :---: | :---: | :---: |
+| **0.8353** | **0.6444** | **0.6203** |
+
+<!-- TODO: add the verified repository link -->
+**Repository:** _link to be added_
+
+## Technical Skills
+
+Technologies I have used or studied.
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | React · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS · Vite |
+| **Backend** | PHP · Laravel · Node.js · REST APIs |
+| **Database** | MySQL |
+| **AI &amp; ML** | Python · XGBoost · Scikit-learn · Pandas · NumPy · Plotly · SHAP · Streamlit |
+| **Tools** | Git · GitHub · VS Code · Postman · Linux |
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="./profile/stats.svg" width="49%" alt="GitHub statistics for charihyahya-max">
+  <img src="./profile/top-langs.svg" width="49%" alt="Most used languages in charihyahya-max repositories">
 </p>
 
-`XGBoost` · `Scikit-learn` · `Pandas` · `NumPy` · `Plotly` · `SHAP` · `Streamlit`
+<p align="center"><sub>Generated by GitHub Actions. Language share reflects repository code, not proficiency.<br>Contribution activity is shown in the graph on <a href="https://github.com/charihyahya-max">my profile</a>.</sub></p>
 
-### Tools & Technologies
+## Certifications
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" />
+| Issuer | Certification |
+| :--- | :--- |
+| **NVIDIA** | Getting Started with AI on Jetson Nano |
+| **HP LIFE** | AI for Beginners |
+| **Red Team Leaders** | Certified Cybersecurity Educator Professional (CCEP) |
+| **Orange Digital Center** | IA &amp; Code: Devenir un Développeur Augmenté |
+
+## Current Focus
+
+- Developing the approval workflow and budget management modules of ProcureFlow
+- Securing a PFE, Full-Stack or Backend Development internship
+- Demonstrating practical software engineering through working projects
+
+## Contact
+
+Open to internship opportunities and technical conversations. Reach me on **[LinkedIn](https://www.linkedin.com/in/yahya-charih-4a211a387/)**.
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Ocean wave footer: Casablanca, Morocco">
 </p>
-
----
-
-## 🚀 Featured Projects
-
-### 01. ProcureFlow Enterprise
-
-**Enterprise Procurement & Supplier Management Platform**
-
-A modular enterprise procurement application designed to manage purchasing workflows, organizational access, and supplier operations.
-
-- Backend: Laravel 13
-- Frontend: React, TypeScript
-- Database: MySQL
-- Architecture: Modular Monolith
-- Authentication: Laravel Sanctum
-
-**Status:** In Development
-
----
-
-### 02. SmartHealth AI
-
-**AI-Powered Diabetes Risk Prediction**
-
-A machine learning application that analyzes health indicators and predicts diabetes risk using the BRFSS dataset.
-
-- Python & Streamlit
-- XGBoost
-- Plotly
-- 253,680 original dataset records
-- 21 predictive features
-
-🔗 [Live Application](https://smarthealth-ai-v2.streamlit.app/)
-
-🔗 [Source Code](https://github.com/charihyahya-max/SmartHealth-AI-V2)
-
----
-
-### 03. ChurnGuard AI
-
-**Customer Churn Prediction & Explainable Machine Learning**
-
-A machine learning project focused on identifying customers at risk of leaving a business.
-
-- Python
-- XGBoost
-- SHAP
-- IBM Telco Customer Churn Dataset
-- Model evaluation and threshold optimization
-
-Model evaluation:
-- ROC-AUC: 0.8353
-- PR-AUC: 0.6444
-- F1-score: 0.6203
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=charihyahya-max&show_icons=true&hide_border=true&bg_color=0D1B2A&title_color=5CE1E6&icon_color=5CE1E6&text_color=E6F1F5&rank_icon=github" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=charihyahya-max&layout=compact&hide_border=true&bg_color=0D1B2A&title_color=5CE1E6&text_color=E6F1F5" alt="Top Languages"/>
-
-</div>
-
----
-
-## 🎓 Certifications
-
-- NVIDIA — Getting Started with AI on Jetson Nano
-- HP LIFE — AI for Beginners
-- Red Team Leaders — Certified Cybersecurity Educator Professional (CCEP)
-- Orange Digital Center — IA & Code: Devenir un Développeur Augmenté
-
----
-
-## 🎯 Current Focus
-
-- Advancing enterprise-level Full-Stack development.
-- Building scalable backend architectures.
-- Improving React and Redux skills.
-- Exploring Machine Learning and AI engineering.
-- Strengthening web security knowledge.
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/charihyahya-max">
-<img src="https://img.shields.io/badge/GitHub-Profile-0D1B2A?style=for-the-badge&logo=github&logoColor=5CE1E6"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yahya-charih-4a211a387/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0D1B2A?style=for-the-badge&logo=linkedin&logoColor=5CE1E6"/>
-</a>
-
-<br/><br/>
-
-**Building solutions. Learning continuously. Engineering the future.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:0F3440,100:5CE1E6&height=100&section=footer" width="100%"/>
-
-</div>
