@@ -1,117 +1,163 @@
 
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- YAHYA CHARIH | PREMIUM DEVELOPER PROFILE               -->
+<!-- DARK NAVY • CYAN • DYNAMIC • PROFESSIONAL              -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
 <div align="left">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,50:111C3D,100:00F5FF&height=200&section=header&text=YAHYA%20CHARIH&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlign=12&fontAlignY=50" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=35&duration=3500&pause=1000&color=00D9FF&vCenter=true&width=750&height=60&lines=YAHYA+CHARIH;FULL+STACK+DEVELOPER;AI+%26+MACHINE+LEARNING" alt="Yahya Charih" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=00F5FF&width=700&lines=%3E+Full+Stack+Developer; %3E+AI+%26+Machine+Learning+Enthusiast; %3E+Building+Digital+Solutions; %3E+Searching+for+PFE+Internship" />
+<p>
+  <strong>Full Stack Developer Student</strong> · Casablanca, Morocco
+</p>
+
+<img src="https://img.shields.io/badge/OFPPT-2nd%20Year-0B1724?style=flat-square&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/Specialization-Full%20Stack-0B1724?style=flat-square&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20PFE-00D9FF?style=flat-square&logoColor=black" />
 
 <br/>
 
-<a href="mailto:charihyah@gmail.com"><img src="https://img.shields.io/badge/MAIL-00F5FF?style=flat-square&logo=gmail&logoColor=050816"/></a>
-<a href="https://github.com/charihyahya-max"><img src="https://img.shields.io/badge/GITHUB-111C3D?style=flat-square&logo=github&logoColor=00F5FF"/></a>
-<a href="https://linkedin.com/in/yahya-charih-4a211a387"><img src="https://img.shields.io/badge/LINKEDIN-111C3D?style=flat-square&logo=linkedin&logoColor=00F5FF"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=charihyah@gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT%20ME%20ON%20GMAIL-00D9FF?style=for-the-badge&logo=gmail&logoColor=black" alt="Send me an email"/>
+</a>
+<a href="https://linkedin.com/in/yahya-charih-4a211a387">
+  <img src="https://img.shields.io/badge/LINKEDIN-0B1724?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/charihyahya-max">
+  <img src="https://img.shields.io/badge/GITHUB-0B1724?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
+</a>
 
 </div>
 
 ---
 
-### `> SYSTEM_PROFILE`
+## ABOUT ME
 
-```text
-┌────────────────────────────────────────────────────┐
-│  DEVELOPER: Yahya Charih                           │
-│  LOCATION : Casablanca, Morocco                     │
-│  EDUCATION: OFPPT — Développement Digital          │
-│  LEVEL    : 2nd Year                                │
-│  SPECIALTY: Full Stack Development                  │
-│  OBJECTIVE: PFE Internship                          │
-└────────────────────────────────────────────────────┘
-```
+I'm Yahya Charih, a Full Stack Developer student at OFPPT in Casablanca, Morocco.
 
-I'm a Full Stack Developer student interested in building modern web applications and intelligent systems.
+I enjoy building practical web applications, designing backend systems, and exploring Artificial Intelligence and Machine Learning.
 
-My focus is on practical development, clean architecture, and continuously improving my technical skills.
+My approach is based on continuous learning, real-world projects, and improving my technical skills through hands-on development.
 
-**Currently seeking a PFE internship in Full Stack Development.**
+- 🎓 **Education:** OFPPT — Développement Digital, 2nd Year
+- 💻 **Specialization:** Full Stack Development
+- 🤖 **Interests:** AI, Machine Learning, Software Engineering
+- 🎯 **Objective:** PFE Internship
+- 📍 **Location:** Casablanca, Morocco
 
 ---
 
-### `> TECH_STACK`
+## TECH STACK
 
-<div align="left">
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,ts,vite,tailwind&theme=dark" alt="Frontend technologies"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,python,fastapi&theme=dark"/>
+### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,python,fastapi&theme=dark" alt="Backend technologies"/>
+</p>
 
-</div>
+### AI & Data Science
 
-```text
-AI / DATA
- ├── Python
- ├── Pandas & NumPy
- ├── Scikit-learn
- ├── XGBoost
- ├── Plotly
- └── SHAP
-```
+<p>
+<img src="https://img.shields.io/badge/Python-0B1724?style=flat-square&logo=python&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Pandas-0B1724?style=flat-square&logo=pandas&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/NumPy-0B1724?style=flat-square&logo=numpy&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Scikit--learn-0B1724?style=flat-square&logo=scikitlearn&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/XGBoost-0B1724?style=flat-square&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Plotly-0B1724?style=flat-square&logo=plotly&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/SHAP-0B1724?style=flat-square&logoColor=00D9FF"/>
+</p>
+
+### Tools & Workflow
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Developer tools"/>
+</p>
 
 ---
 
-### `> PROJECTS.exe`
+## FEATURED PROJECTS
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🩺 SmartHealth AI
-`MACHINE LEARNING`
+### SmartHealth AI
 
-Diabetes risk prediction using XGBoost and BRFSS data.
+**AI-Powered Diabetes Risk Prediction**
 
-[Live Demo ↗](https://smarthealth-ai-v2.streamlit.app)
+A Machine Learning application that estimates diabetes risk using health-related data.
 
-[Source Code ↗](https://github.com/charihyahya-max/SmartHealth-AI-V2)
+- XGBoost
+- BRFSS Dataset
+- Streamlit
+- Plotly
+
+<a href="https://smarthealth-ai-v2.streamlit.app">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-00D9FF?style=for-the-badge&logo=streamlit&logoColor=black"/>
+</a>
+
+<a href="https://github.com/charihyahya-max/SmartHealth-AI-V2">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-0B1724?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 📊 ChurnGuard AI
-`PREDICTIVE ANALYTICS`
+### ChurnGuard AI
 
-Customer churn prediction with XGBoost and SHAP.
+**Customer Churn Prediction**
 
-**ROC-AUC:** 0.8353
+A Machine Learning project focused on predicting customer churn and explaining model predictions.
 
-**F1-score:** 0.6203
+- IBM Telco Dataset
+- XGBoost
+- SHAP Explainability
+- ROC-AUC: 0.8353
+- F1-score: 0.6203
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🏢 ProcureFlow Enterprise
-`FULL STACK`
+### ProcureFlow Enterprise
 
-Enterprise procurement platform.
+**Enterprise Procurement Platform**
 
-React · TypeScript · Laravel · MySQL
+An enterprise-oriented platform for procurement and supplier workflows.
 
-<kbd>IN DEVELOPMENT</kbd>
+- React
+- TypeScript
+- Laravel
+- MySQL
+- Purchase Requests
+- Approval Workflows
+- Audit Logs
+
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-F59E0B?style=flat-square"/>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### 🐠 Betta Fish AI
-`DEEP LEARNING`
+### Betta Fish AI
 
-Betta fish image classification.
+**AI-Powered Betta Fish Classification**
 
-React · FastAPI · TensorFlow
+A Deep Learning application for classifying Betta fish images.
 
-<kbd>IN DEVELOPMENT</kbd>
+- React + TypeScript
+- FastAPI
+- TensorFlow
+- Image Classification
+
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-F59E0B?style=flat-square"/>
 
 </td>
 </tr>
@@ -119,38 +165,42 @@ React · FastAPI · TensorFlow
 
 ---
 
-### `> GITHUB_METRICS`
+## CERTIFICATIONS & TRAINING
 
-<img src="https://github-readme-stats.vercel.app/api?username=charihyahya-max&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=E2E8F0"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charihyahya-max&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E2E8F0"/>
-
-<img src="https://streak-stats.demolab.com?user=charihyahya-max&hide_border=true&background=050816&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF"/>
-
----
-
-### `> CERTIFICATIONS.log`
-
-- NVIDIA — Getting Started with AI on Jetson Nano
-- HP LIFE — AI for Beginners
-- Red Team Leaders — CCEP
-- OFPPT — Certified Fundamental Cybersecurity Practitioner
-- Orange Digital Center — IA & Code : Devenir un Développeur Augmenté
+- **NVIDIA** — Getting Started with AI on Jetson Nano
+- **HP LIFE** — AI for Beginners
+- **Red Team Leaders** — Certified Cybersecurity Educator Professional (CCEP)
+- **OFPPT** — Certified Fundamental Cybersecurity Practitioner
+- **Orange Digital Center Club Sidi Maarouf** — IA & Code : Devenir un Développeur Augmenté
 
 ---
 
-### `> ESTABLISH_CONNECTION`
+## GITHUB ANALYTICS
 
-<a href="mailto:charihyah@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-00F5FF?style=for-the-badge&logo=gmail&logoColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api?username=charihyahya-max&show_icons=true&hide_border=true&bg_color=0B1724&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charihyahya-max&layout=compact&hide_border=true&bg_color=0B1724&title_color=00D9FF&text_color=E6EDF3" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=charihyahya-max&hide_border=true&background=0B1724&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=E6EDF3&dates=8B949E" alt="GitHub streak"/>
+
+---
+
+## LET'S CONNECT
+
+I'm open to PFE internship opportunities, collaborations, and professional discussions related to Full Stack Development and AI.
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=charihyah@gmail.com">
+  <img src="https://img.shields.io/badge/SEND%20ME%20A%20MESSAGE%20%E2%86%97-00D9FF?style=for-the-badge&logo=gmail&logoColor=black" alt="Send a message through Gmail"/>
 </a>
 
 <a href="https://linkedin.com/in/yahya-charih-4a211a387">
-<img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0B1724?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
 </a>
 
-```bash
-$ echo "Let's build something meaningful."
-```
+<br/><br/>
 
-
+<sub>Building real projects. Learning continuously. Improving every day.</sub>
