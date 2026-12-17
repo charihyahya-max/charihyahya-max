@@ -1,119 +1,135 @@
 
 <div align="left">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1724&height=150&section=header&text=YAHYA%20CHARIH&fontSize=42&fontColor=00D9FF&animation=fadeIn&fontAlign=10&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,50:111C3D,100:00F5FF&height=200&section=header&text=YAHYA%20CHARIH&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlign=12&fontAlignY=50" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=00D9FF&width=650&lines=Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Real+World+Projects;Open+to+PFE+Internship" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=700&color=00F5FF&width=700&lines=%3E+Full+Stack+Developer; %3E+AI+%26+Machine+Learning+Enthusiast; %3E+Building+Digital+Solutions; %3E+Searching+for+PFE+Internship" />
 
 <br/>
 
-<a href="https://github.com/charihyahya-max">
-<img src="https://img.shields.io/badge/GITHUB-0B1724?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-<a href="https://linkedin.com/in/yahya-charih-4a211a387">
-<img src="https://img.shields.io/badge/LINKEDIN-0B1724?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/>
-</a>
-<a href="mailto:charihyah@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-0B1724?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
-</a>
+<a href="mailto:charihyah@gmail.com"><img src="https://img.shields.io/badge/MAIL-00F5FF?style=flat-square&logo=gmail&logoColor=050816"/></a>
+<a href="https://github.com/charihyahya-max"><img src="https://img.shields.io/badge/GITHUB-111C3D?style=flat-square&logo=github&logoColor=00F5FF"/></a>
+<a href="https://linkedin.com/in/yahya-charih-4a211a387"><img src="https://img.shields.io/badge/LINKEDIN-111C3D?style=flat-square&logo=linkedin&logoColor=00F5FF"/></a>
 
 </div>
 
 ---
 
-## ▌ABOUT ME
+### `> SYSTEM_PROFILE`
 
-```yaml
-name: Yahya Charih
-location: Casablanca, Morocco
-education: OFPPT - Développement Digital
-year: 2nd Year
-specialization: Full Stack Development
-goal: PFE Internship
+```text
+┌────────────────────────────────────────────────────┐
+│  DEVELOPER: Yahya Charih                           │
+│  LOCATION : Casablanca, Morocco                     │
+│  EDUCATION: OFPPT — Développement Digital          │
+│  LEVEL    : 2nd Year                                │
+│  SPECIALTY: Full Stack Development                  │
+│  OBJECTIVE: PFE Internship                          │
+└────────────────────────────────────────────────────┘
 ```
 
-Full Stack Developer student focused on building modern web applications and exploring Artificial Intelligence.
+I'm a Full Stack Developer student interested in building modern web applications and intelligent systems.
 
-I develop practical projects using React, Laravel, MySQL, Python, and Machine Learning technologies.
+My focus is on practical development, clean architecture, and continuously improving my technical skills.
 
-**Currently seeking a PFE Internship in Full Stack Development.**
+**Currently seeking a PFE internship in Full Stack Development.**
 
 ---
 
-## ▌TECHNOLOGIES
+### `> TECH_STACK`
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,ts,vite,tailwind&theme=dark"/>
+<div align="left">
 
-### Backend & Database
+<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite&theme=dark"/>
+
 <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,python,fastapi&theme=dark"/>
 
-### AI & Data
-<img src="https://img.shields.io/badge/Pandas-0B1724?style=flat-square&logo=pandas&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/NumPy-0B1724?style=flat-square&logo=numpy&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Scikit--learn-0B1724?style=flat-square&logo=scikitlearn&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/XGBoost-0B1724?style=flat-square&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/Plotly-0B1724?style=flat-square&logo=plotly&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/SHAP-0B1724?style=flat-square&logoColor=00D9FF"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+
+</div>
+
+```text
+AI / DATA
+ ├── Python
+ ├── Pandas & NumPy
+ ├── Scikit-learn
+ ├── XGBoost
+ ├── Plotly
+ └── SHAP
+```
 
 ---
 
-## ▌SELECTED PROJECTS
+### `> PROJECTS.exe`
 
-### 01 / SmartHealth AI
-**Diabetes Risk Prediction**
+<table>
+<tr>
+<td width="50%">
 
-Machine Learning application using XGBoost and BRFSS health data.
+#### 🩺 SmartHealth AI
+`MACHINE LEARNING`
 
-- Streamlit
-- XGBoost
-- Plotly
+Diabetes risk prediction using XGBoost and BRFSS data.
 
-[Live Demo](https://smarthealth-ai-v2.streamlit.app) · [GitHub](https://github.com/charihyahya-max/SmartHealth-AI-V2)
+[Live Demo ↗](https://smarthealth-ai-v2.streamlit.app)
+
+[Source Code ↗](https://github.com/charihyahya-max/SmartHealth-AI-V2)
+
+</td>
+<td width="50%">
+
+#### 📊 ChurnGuard AI
+`PREDICTIVE ANALYTICS`
+
+Customer churn prediction with XGBoost and SHAP.
+
+**ROC-AUC:** 0.8353
+
+**F1-score:** 0.6203
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 🏢 ProcureFlow Enterprise
+`FULL STACK`
+
+Enterprise procurement platform.
+
+React · TypeScript · Laravel · MySQL
+
+<kbd>IN DEVELOPMENT</kbd>
+
+</td>
+<td width="50%">
+
+#### 🐠 Betta Fish AI
+`DEEP LEARNING`
+
+Betta fish image classification.
+
+React · FastAPI · TensorFlow
+
+<kbd>IN DEVELOPMENT</kbd>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 02 / ChurnGuard AI
-**Customer Churn Prediction**
+### `> GITHUB_METRICS`
 
-Predictive model using the IBM Telco dataset with SHAP explainability.
+<img src="https://github-readme-stats.vercel.app/api?username=charihyahya-max&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=E2E8F0"/>
 
-- ROC-AUC: 0.8353
-- F1-score: 0.6203
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charihyahya-max&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=E2E8F0"/>
 
----
-
-### 03 / ProcureFlow Enterprise
-**Enterprise Procurement Platform**
-
-React, TypeScript, Laravel, MySQL.
-
-Organization management, purchase requests, and approval workflows.
-
-`IN DEVELOPMENT`
+<img src="https://streak-stats.demolab.com?user=charihyahya-max&hide_border=true&background=050816&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF"/>
 
 ---
 
-### 04 / Betta Fish AI
-**Deep Learning Image Classification**
-
-React, TypeScript, FastAPI, TensorFlow.
-
-`IN DEVELOPMENT`
-
----
-
-## ▌GITHUB ANALYTICS
-
-<img src="https://github-readme-stats.vercel.app/api?username=charihyahya-max&show_icons=true&hide_border=true&bg_color=0B1724&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3" width="100%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charihyahya-max&layout=compact&hide_border=true&bg_color=0B1724&title_color=00D9FF&text_color=E6EDF3" width="100%"/>
-
-<img src="https://streak-stats.demolab.com?user=charihyahya-max&hide_border=true&background=0B1724&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" width="100%"/>
-
----
-
-## ▌CERTIFICATIONS
+### `> CERTIFICATIONS.log`
 
 - NVIDIA — Getting Started with AI on Jetson Nano
 - HP LIFE — AI for Beginners
@@ -123,20 +139,18 @@ React, TypeScript, FastAPI, TensorFlow.
 
 ---
 
-## ▌CONTACT
-
-**Yahya Charih — Casablanca, Morocco**
+### `> ESTABLISH_CONNECTION`
 
 <a href="mailto:charihyah@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL%20ME-00D9FF?style=for-the-badge&logo=gmail&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-00F5FF?style=for-the-badge&logo=gmail&logoColor=050816"/>
 </a>
 
 <a href="https://linkedin.com/in/yahya-charih-4a211a387">
-<img src="https://img.shields.io/badge/LINKEDIN-0B1724?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/charihyahya-max">
-<img src="https://img.shields.io/badge/GITHUB-0B1724?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
+```bash
+$ echo "Let's build something meaningful."
+```
 
-<sub>Build. Learn. Improve.</sub>
+
